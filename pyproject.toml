@@ -1,0 +1,10 @@
+[project]
+name = "radionda"
+version = "0.1.0"
+description = "An SDR-based signal detection system that monitors radio frequencies and alerts humans through Arduino-controlled peripherals"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "pyrtlsdr>=0.3.0",
+    "pyserial>=3.5",
+]
